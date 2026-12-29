@@ -83,6 +83,7 @@ const BOTS = {
   botA14: process.env.BOT_TOKEN_A14,
   botA15: process.env.BOT_TOKEN_A15,
   botA16: process.env.BOT_TOKEN_A16,
+  botA17: process.env.BOT_TOKEN_A17,
 
 };
 
